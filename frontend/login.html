@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Thrifted & Found</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="card form-wrap">
+        <h1>Welcome Back</h1>
+        <p>Login to continue shopping or managing your listings.</p>
+        <form id="loginForm">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" required />
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" required />
+          </div>
+          <button type="submit">Login</button>
+          <div id="message"></div>
+        </form>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/auth.js"></script>
+  </body>
+</html>

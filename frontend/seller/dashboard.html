@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seller Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="dashboard-hero card">
+        <h1>Seller Dashboard</h1>
+        <p>Manage listings, track who ordered your products, and monitor total sales performance.</p>
+      </section>
+
+      <section class="dashboard-layout">
+        <article class="card dashboard-section">
+          <h2>Add Product</h2>
+          <form id="productForm" class="seller-form">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" type="text" required />
+            </div>
+            <div>
+              <label for="description">Description</label>
+              <textarea id="description" rows="4" required></textarea>
+            </div>
+            <div class="seller-form-grid">
+              <div>
+                <label for="price">Price</label>
+                <input id="price" type="number" min="0" step="0.01" required />
+              </div>
+              <div>
+                <label for="condition">Condition</label>
+                <select id="condition" required>
+                  <option value="Like new">Like new</option>
+                  <option value="Good">Good</option>
+                  <option value="Fair">Fair</option>
+                </select>
+              </div>
+              <div>
+                <label for="category">Category</label>
+                <select id="category" required>
+                  <option value="clothing">Clothing</option>
+                  <option value="accessories">Accessories</option>
+                  <option value="footwear">Footwear</option>
+                </select>
+              </div>
+              <div>
+                <label for="imageUrl">Image URL</label>
+                <input id="imageUrl" type="url" placeholder="https://..." />
+              </div>
+            </div>
+            <button type="submit">Save Product</button>
+            <div id="message"></div>
+          </form>
+        </article>
+
+        <article class="card dashboard-section">
+          <h2>Sales Snapshot</h2>
+          <div id="salesSummary" class="stats-grid"></div>
+        </article>
+      </section>
+
+      <section class="dashboard-section">
+        <h2>Your Products</h2>
+        <div id="sellerProducts" class="grid"></div>
+      </section>
+
+      <section class="dashboard-section">
+        <h2>Detailed Sales</h2>
+        <p class="section-note">See exactly who ordered which product and your line-by-line revenue.</p>
+        <div id="salesDetails"></div>
+      </section>
+
+      <section class="dashboard-section">
+        <h2>Orders On Your Products</h2>
+        <div id="sellerOrders"></div>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/seller-dashboard.js"></script>
+  </body>
+</html>
